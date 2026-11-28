@@ -21,7 +21,7 @@ header{background:#211c16;color:var(--paper)}.top{display:flex;justify-content:s
 <section class="hero"><div class="wrap"><div class="date">2026.12.27 — 12.29 · 2박 3일</div><h1>후쿠오카<br><span>한 잔.</span></h1><p>친구들과 라멘 한 그릇, 텐진 쇼핑, 로컬 생맥주.</p></div><a class="photo" href="https://www.crossroadfukuoka.jp/business/photo/2390">사진 제공 · 후쿠오카현 관광연맹</a></section>
 <div class="strip"><div class="wrap"><span>여행 동선</span> 하카타·나카스 → 텐진·다이묘 → 하카타</div></div>
 <section class="wrap" aria-label="숙소" style="padding-top:26px"><article class="card"><small>숙소 · 3명 · 2박</small><h3>기온 스테이</h3><p>12월 27일 체크인 · 12월 29일 체크아웃</p><div class="links"><a href="https://www.booking.com/hotel/jp/gion-stay.ko.html" target="_blank" rel="noopener">Booking.com 숙소 안내 ↗</a></div></article></section>
-<section id="schedule" class="wrap section"><div class="section-head"><h2>3일 일정</h2><p>도착·출국 시간에 맞춰 앞뒤 일정을 조절해요.</p></div><div class="tabs" aria-label="여행 날짜"></div><div class="itinerary" aria-live="polite"></div></section>
+<section id="schedule" class="wrap section"><div class="section-head"><h2>3일 일정</h2><p>가는 편 06:55 · 돌아오는 편 21:00 (현지 출발 시각)</p></div><div class="tabs" aria-label="여행 날짜"></div><div class="itinerary" aria-live="polite"></div></section>
 <section id="places" class="wrap section"><div class="section-head"><h2>장소 모아보기</h2></div><div class="filters" aria-label="장소 종류"></div><div class="cards" aria-live="polite"></div><p class="reminder"><strong>연말 체크</strong> · 모츠나베는 인원수에 맞춰 예약을 확인하고, 야타이와 탭룸은 출발 전에 영업 공지를 한 번 더 봐요. <a href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904" target="_blank" rel="noopener">JR 하카타시티 연말 공지 ↗</a></p></section>
 </main><footer><div class="wrap">후쿠오카 한 잔 · 2026.12.27–29</div></footer>
 <script>
@@ -36,15 +36,22 @@ const places = {
  comatsu:['맥주','후쿠오카 크래프트 × 코마츠','하카타역 쪽의 탭룸. 나카스 야타이 대신 들르거나 저녁 전에 한 잔.','FUKUOKA CRAFT BREWING with COMATSU Hakata','https://fukuokacraft.com/pages/taproom'],
  shrine:['산책','구시다 신사','시간이 남으면 나카스로 가기 전에 20분 정도만 둘러봐요.','Kushida Shrine Fukuoka','https://gofukuoka.jp/en/spots/detail/26906']
 };
+const travel = {
+ outbound:['이동','한국 출발','06:55 출발편. 출발 공항과 체크인 마감은 항공권에서 확인해요.'],
+ arrival:['이동','후쿠오카 공항 → 기온','입국 후 기온으로 이동해 점심. 짐을 먼저 맡길 수 있는지는 숙소에 확인해요.','Fukuoka Airport International Terminal','https://www.fukuoka-airport.jp/en/access/index.html'],
+ checkout:['숙소','기온 스테이 체크아웃','짐은 숙소에 보관 가능한지 확인하고, 필요하면 하카타역 코인로커를 이용해요.'],
+ airport:['이동','후쿠오카 공항 국제선 터미널','17:30쯤 하카타에서 출발해 18:30 도착을 목표로 해요. 지하철을 타면 국내선 터미널에서 국제선 셔틀로 갈아타요.','Fukuoka Airport International Terminal','https://www.fukuoka-airport.jp/en/access/subway.html'],
+ inbound:['이동','후쿠오카 출발','21:00 출발편. 항공사 체크인 마감 시간을 확인해요.']
+};
 const days = [
- ['12.27 일','하카타 · 나카스','첫날은 모츠나베와 강변','기온 스테이 체크인 후, 여유가 있으면 구시다 신사에 들렀다가 저녁을 먹어요.',[['오후','shrine'],['저녁','yamanaka'],['밤','yatai']]],
+ ['12.27 일','하카타 · 나카스','첫날은 모츠나베와 강변','기온 스테이 체크인 후, 여유가 있으면 구시다 신사에 들렀다가 저녁을 먹어요.',[['06:55','outbound'],['도착 후','arrival'],['오후','shrine'],['저녁','yamanaka'],['밤','yatai']]],
  ['12.28 월','텐진 · 다이묘','낮엔 쇼핑, 밤엔 탭룸','텐진에서 점심과 쇼핑을 하고 다이묘에서 맥주로 마무리해요.',[['점심','ramen'],['오후','parco'],['오후','chika'],['저녁','craft']]],
- ['12.29 화','하카타 · 공항','선물 사고 공항으로','기온 스테이 체크아웃 후, 오전 비행기면 공항으로 바로 이동해요. 시간이 남으면 하카타역에서 선물과 점심을 해결해요.',[['오전','amu']]]
+ ['12.29 화','하카타 · 공항','선물 사고 공항으로','기온 스테이 체크아웃 후 하카타역에서 점심과 선물 쇼핑. 21:00 비행기에 맞춰 저녁 전에 공항으로 이동해요.',[['오전','checkout'],['점심·오후','amu'],['17:30경','airport'],['21:00','inbound']]]
 ];
-const links = ([,, ,query,url]) => '<div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)+'">지도 ↗</a><a target="_blank" rel="noopener" href="'+url+'">공식 안내 ↗</a></div>';
+const links = ([,,,query,url]) => url ? '<div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)+'">지도 ↗</a><a target="_blank" rel="noopener" href="'+url+'">공식 안내 ↗</a></div>' : '';
 function renderDay(index){
  const [date,area,title,description,stops]=days[index];
- document.querySelector('.itinerary').innerHTML='<div class="day"><small>'+date+' · '+area+'</small><h3>'+title+'</h3><p>'+description+'</p></div><div class="stops">'+stops.map(([time,key])=>{const p=places[key];return '<article class="stop"><span class="time">'+time+'</span><div><h4>'+p[1]+'</h4><p>'+p[2]+'</p>'+links(p)+'</div></article>'}).join('')+'</div>';
+ document.querySelector('.itinerary').innerHTML='<div class="day"><small>'+date+' · '+area+'</small><h3>'+title+'</h3><p>'+description+'</p></div><div class="stops">'+stops.map(([time,key])=>{const p=places[key] ?? travel[key];return '<article class="stop"><span class="time">'+time+'</span><div><h4>'+p[1]+'</h4><p>'+p[2]+'</p>'+links(p)+'</div></article>'}).join('')+'</div>';
 }
 function renderPlaces(filter){
  document.querySelector('.cards').innerHTML=Object.values(places).filter(p=>filter==='전체'||p[0]===filter).map(p=>'<article class="card"><small>'+p[0]+'</small><h3>'+p[1]+'</h3><p>'+p[2]+'</p>'+links(p)+'</article>').join('');
