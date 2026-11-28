@@ -285,7 +285,7 @@ function controls(container, items, label, activate){
  });
 }
 controls('.tabs',days,day=>'<strong>'+day[0]+'</strong><small>'+day[1]+'</small>',(_,index)=>renderDay(index));
-controls('.filters',['전체','맛집','쇼핑','맥주','산책'],filter=>filter,renderPlaces);
+controls('.filters',['전체','맛집','쇼핑','맥주','산책'],filter=>filter,filter=>renderPlaces(filter));
 controls('.subfilters',['전체',...Object.keys(foodGroups)],filter=>filter,filter=>renderPlaces('맛집',filter));
 renderDay(0);
 renderPlaces('전체');
