@@ -80,10 +80,10 @@ header{background:#211c16;color:var(--paper)}.top{display:flex;justify-content:s
 <header><div class="wrap top"><a class="brand" href="#top">후쿠오카 한 잔</a><nav aria-label="페이지 메뉴"><a href="#schedule">일정</a><a href="#route">동선</a><a href="#places">후보</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="wrap"><div class="date">2026.12.27 — 12.29 · 2박 3일</div><h1>후쿠오카<br><span>한 잔.</span></h1><p>친구들과 라멘 한 그릇, 텐진 쇼핑, 로컬 생맥주.</p></div><a class="photo" href="https://www.crossroadfukuoka.jp/business/photo/2390">사진 제공 · 후쿠오카현 관광연맹</a></section>
-<div class="strip"><div class="wrap"><span>여행 동선</span> 기온·나카스 → 텐진 → 하카타역 → 공항</div></div>
+<div class="strip"><div class="wrap"><span>여행 동선</span> 기온·나카스 → 오호리·텐진 → 하카타역 → 공항</div></div>
 <section class="wrap" aria-label="숙소" style="padding-top:26px"><article class="card"><small>숙소 · 3명 · 2박</small><h3>기온 스테이</h3><p>12월 27일 체크인 · 12월 29일 체크아웃</p><div class="links"><a href="https://www.booking.com/hotel/jp/gion-stay.ko.html" target="_blank" rel="noopener">Booking.com 숙소 안내 ↗</a></div></article></section>
 <section id="schedule" class="wrap section"><div class="section-head"><h2>3일 일정</h2><p>가는 편 06:55 · 돌아오는 편 21:00 (현지 출발 시각)</p></div><div class="tabs" aria-label="여행 날짜"></div><div class="itinerary"></div><p class="schedule-note">일정을 누르면 오른쪽에서 후보가 열려요. 고른 일정은 이 브라우저에 저장돼요.</p><div id="route" class="route" aria-live="polite"></div></section>
-<section id="places" class="wrap section"><div class="section-head"><h2>장소 후보</h2><p>메뉴별로 골라보고 타베로그에서 최신 평점·후기·메뉴를 확인해요.</p></div><div class="filters" aria-label="장소 종류"></div><div class="filters subfilters" aria-label="맛집 메뉴" hidden></div><div class="place-groups" aria-live="polite"></div><p class="reminder"><strong>연말 체크</strong> · 모츠나베는 인원수에 맞춰 예약을 확인하고, 야타이와 탭룸은 출발 전에 영업 공지를 한 번 더 봐요. <a href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904" target="_blank" rel="noopener">JR 하카타시티 연말 공지 ↗</a></p></section>
+<section id="places" class="wrap section"><div class="section-head"><h2>장소 후보</h2><p>메뉴별로 골라보고 타베로그에서 최신 평점·후기·메뉴를 확인해요.</p></div><div class="filters" aria-label="장소 종류"></div><div class="filters subfilters" aria-label="맛집 메뉴" hidden></div><div class="place-groups" aria-live="polite"></div><p class="reminder"><strong>연말 체크</strong> · 미즈타키·야키토리는 인원수에 맞춰 미리 예약하고, 야타이와 탭룸은 출발 전에 영업 공지를 한 번 더 봐요. <a href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904" target="_blank" rel="noopener">JR 하카타시티 연말 공지 ↗</a></p></section>
 </main><dialog class="picker" aria-labelledby="picker-title"><div class="picker-head"><div><small class="picker-slot"></small><h3 id="picker-title">다른 후보로 변경</h3></div><button type="button" class="picker-close" aria-label="닫기">✕</button></div><div class="picker-body"></div></dialog><footer><div class="wrap">후쿠오카 한 잔 · 2026.12.27–29</div></footer>
 <script>
 const places = {
@@ -100,17 +100,17 @@ const places = {
 const foodGroups = {
  '돈코츠 라멘':['ramen','issou','nagahamaya','daruma','ikkousha'],
  '우동':['daichi','inaba','karonouron','taira'],
- '모츠나베':['yamanaka','oyama','maedaya'],
  '미즈타키':['toriden','nagano'],
- '스시·해산물':['hyotan','kaiten','gomasaba','toyoichi','kawataro','uogashi'],
+ '스시·해산물':['okiyo','hyotan','kaiten','gomasaba','toyoichi','kawataro','uogashi'],
  '야키토리·닭껍질':['suikyo','kawaya','hachibei','nobuhide','kuroda'],
  '교자':['tetsunabe','lee','houuntei'],
  '명란·덴푸라':['mentai','hirao'],
  '야타이':['yatai','tomochan'],
- '디저트':['suzukake']
+ '디저트':['suzukake'],
+ '모츠나베':['yamanaka','oyama','maedaya']
 };
 // Places locals go to, shown with a 로컬 badge and the 로컬 filter.
-const local = new Set(['nagahamaya','daruma','karonouron','taira','maedaya','hachibei','nobuhide','kuroda','houuntei','kawataro','nagano','suikyo','kawaya','tetsunabe','lee','inaba','gomasaba']);
+const local = new Set(['nagahamaya','daruma','karonouron','taira','maedaya','hachibei','nobuhide','kuroda','houuntei','kawataro','nagano','suikyo','kawaya','tetsunabe','lee','inaba','gomasaba','okiyo','nishijin','ropponmatsu']);
 const reviews = {
  ramen:'A400103/40004980', yamanaka:'A400101/40055183',
  craft:'A400104/40046365', comatsu:'A400101/40066989'
@@ -148,6 +148,7 @@ const candidates = {
  kuroda:['맛집','야키토리 쿠로다','기온 · 숙소 바로 근처, 손님 대부분이 현지인인 야키토리. 모둠 꼬치와 소고기 꼬치 추천. 18:00–01:00, 일요일 휴무. 금방 차니 예약 추천(092-281-7115).','焼きとり 黒田 博多区祇園町6-33',''],
  houuntei:['맛집','호운테이','나카스 · 1949년 창업, 하카타 한입 교자의 원조로 꼽혀요. 마늘 없이 담백해서 1인 두 접시도 가능.','宝雲亭 中洲本店','A400102/40000125'],
  kawataro:['맛집','가와타로 나카스 본점','나카스 · 수조에서 바로 뜨는 오징어 활어회. 점심 정식 4천 엔대, 예약 권장.','河太郎 中洲本店','A400102/40000013'],
+ okiyo:['맛집','오키요 (나가하마 시장 식당)','나가하마 선어시장 시장회관 1층 · 1947년 창업, 시장 사람들이 오는 정식집. 아침에 회·생선구이 정식. 일요일·시장 휴장일엔 아침 영업이 없어요.','おきよ 長浜 市場会館','A400104/40000036'],
  uogashi:['맛집','스시 하카타 우오가시 1번가점','하카타역 지하 · 회전초밥. 쉬는 시간 없이 이른 저녁을 먹을 때.','寿司 博多魚がし 博多1番街店','A400101/40027597']
 };
 for (const [key,[type,name,description,query,review]] of Object.entries(candidates)) {
@@ -159,6 +160,12 @@ Object.assign(places,{
  hankyu:['쇼핑','하카타 한큐','하카타역 · 지하 식품관에서 과자와 먹거리 선물 사기.','Hakata Hankyu','https://www.hankyu-dept.co.jp/hakata/'],
  one:['쇼핑','원 후쿠오카 빌딩','텐진 · 패션과 리빙 매장을 둘러보고 카페에서 쉬기.','ONE FUKUOKA BLDG','https://onefukuoka-building.jp/'],
  solaria:['쇼핑','솔라리아 플라자','텐진 · 패션과 잡화. 파르코와 함께 묶기 좋은 쇼핑몰.','Solaria Plaza Fukuoka','https://www.solariaplaza.com/'],
+ ohori:['산책','오호리 공원','호수 한 바퀴(약 2km) 산책. 근처 후쿠오카시 미술관이나 호숫가 카페에 들르기 좋아요.','Ohori Park Fukuoka'],
+ momochi:['산책','모모치 해변 · 후쿠오카 타워','오호리 공원에서 서쪽으로. 해변을 걷고 타워 전망대(9:30–22:00)에서 바다 보기. 지하철이 안 닿아 버스나 택시로 가요.','Fukuoka Tower','https://www.crossroadfukuoka.jp/feature/fukuokatower'],
+ ropponmatsu:['산책','롯폰마쓰','오호리 공원 남쪽의 조용한 동네. 츠타야 서점·카페와 과학관이 있어요.','六本松421'],
+ nishijin:['산책','니시진 상점가','후쿠오카 타워 근처의 현지인 상권. 관광지 말고 동네에서 먹고 마시고 싶을 때.','西新商店街'],
+ dazaifu:['산책','다자이후 텐만구 (반나절)','니시테쓰 텐진역에서 전철로 30–40분. 반나절이 들어서 하루 일정을 통째로 바꿀 때만. 연말엔 참배객으로 붐벼요.','Dazaifu Tenmangu'],
+ lalaport:['쇼핑','라라포트 후쿠오카','실물 크기 건담이 서 있는 쇼핑몰. 하카타역에서 버스로 20분쯤.','LaLaport Fukuoka','https://mitsui-shopping-park.com/lalaport/fukuoka/'],
  // shortcut: luggage prices/hours are from 2024–25 news, re-check before the trip.
  crosta:['짐','Crosta 하카타 (하카타역 2층)','신칸센 히카리 광장 쪽 짐 보관소. 9:00–20:00, 큰 짐 1개 1,000엔 정도. 하카타역·캐널시티 쪽에서 놀 때.','Crosta Hakata JR Hakata Station'],
  stayluggage:['짐','기온 스테이에 맡기기','체크아웃 후 맡아주는지 숙소에 먼저 물어봐요. 기온역이 공항선이라 찾아서 바로 공항으로 가기 좋아요.','Gion Stay Fukuoka'],
@@ -171,12 +178,12 @@ const travel = {
  dropoff:['숙소','숙소에 쇼핑한 짐 두기','산 물건을 숙소에 내려놓고 가볍게 저녁 먹으러 나가요.'],
  pack:['숙소','짐 싸기','다음 날 체크아웃 전에 정신없지 않게 오늘 밤에 캐리어를 다 싸 둬요. 액체류 선물은 위탁 수하물 쪽에 넣어요.'],
  checkout:['숙소','기온 스테이 체크아웃','전날 싸 둔 짐을 들고 나와요.'],
- pickup:['이동','짐 찾기 → 공항','맡긴 짐을 찾아 17:30쯤 공항으로 출발해요. 지하철이면 국내선 터미널에서 국제선 셔틀로 갈아타요.','Fukuoka Airport International Terminal','https://www.fukuoka-airport.jp/en/access/subway.html'],
+ pickup:['이동','짐 찾기 → 공항','맡긴 짐을 찾아 17:30쯤 공항으로 출발해요. 지하철이면 국내선 터미널에서 국제선 셔틀로 갈아타요. 하카타역에서는 국제선 직행 버스도 있어요.','Fukuoka Airport International Terminal','https://www.fukuoka-airport.jp/en/access/subway.html'],
  inbound:['이동','후쿠오카 출발','21:00 출발편. 18:30쯤 공항 도착을 목표로 하고, 항공사 체크인 마감 시간을 확인해요.']
 };
 const days = [
- ['12.27 일','하카타 · 나카스','첫날은 모츠나베와 강변','기온역에 내려 구시다 신사 근처에서 점심. 체크인 후 저녁은 모츠나베, 밤엔 나카스 강변.',[['06:55','outbound'],['도착 후','arrival'],['점심','karonouron'],['오후','shrine'],['저녁','yamanaka'],['밤','yatai']]],
- ['12.28 월','텐진 → 하카타역','쇼핑 끝내고 짐 싸는 날','텐진에서 점심과 쇼핑, 하카타역에서 선물까지 다 사서 숙소에 두고 나와요. 저녁은 숙소 근처 야키토리 쿠로다, 밤엔 짐 싸기.',[['점심','ramen'],['오후','parco'],['오후','chika'],['16:00','hankyu'],['18:00','dropoff'],['저녁','kuroda'],['2차','aozora'],['밤','pack']]],
+ ['12.27 일','하카타 · 나카스','첫날은 미즈타키와 강변','기온역에 내려 구시다 신사 근처에서 점심. 체크인 후 저녁은 닭전골 미즈타키, 밤엔 나카스 강변.',[['06:55','outbound'],['도착 후','arrival'],['점심','karonouron'],['오후','shrine'],['저녁','toriden'],['밤','yatai']]],
+ ['12.28 월','오호리 → 텐진 → 하카타역','쇼핑 끝내고 짐 싸는 날','나가하마 시장에서 아침, 오호리 공원 산책. 텐진에서 점심과 쇼핑, 하카타역에서 선물까지 다 사서 숙소에 두고 나와요. 저녁은 숙소 근처 야키토리 쿠로다, 밤엔 짐 싸기.',[['아침','okiyo'],['오전','ohori'],['점심','ramen'],['오후','parco'],['오후','chika'],['16:00','hankyu'],['18:00','dropoff'],['저녁','kuroda'],['2차','aozora'],['밤','pack']]],
  ['12.29 화','하카타 · 공항','가볍게 먹고 놀다 공항으로','체크아웃하고 짐부터 맡긴 뒤 점심, 가벼운 쇼핑, 이른 저녁. 놀러 가는 곳 근처에 짐을 맡겨요.',[['10:00','checkout'],['체크아웃 후','crosta'],['점심','taira'],['오후','canal'],['16:00','uogashi'],['17:30','pickup'],['21:00','inbound']]]
 ];
 function external(url,label) {
@@ -191,21 +198,21 @@ function links([,,,query,url], key) {
  return '<div class="links">'+map+tabelog+official+'</div>';
 }
 const badge = key => local.has(key) ? ' <span class="badge">로컬</span>' : '';
-// v2: day slots changed, so v1 slot indices would point at the wrong stops.
-const storageKey = 'fukuoka-trip-itinerary-v2';
+// v3: day slots changed, so v1 slot indices would point at the wrong stops.
+const storageKey = 'fukuoka-trip-itinerary-v3';
 let selections = {};
 try { selections = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
 const hotel = ['기온 스테이','Gion Stay Fukuoka'];
 const terminal = ['후쿠오카 공항 국제선','Fukuoka Airport International Terminal'];
 const routeTips = [
  '공항에서 지하철 공항선을 타면 기온역까지 한 번에 가요. 점심·신사·저녁·야타이 모두 기온·나카스에서 걸어 다닐 수 있어요.',
- '텐진 점심 → 텐진 쇼핑 → 하카타역 선물 → 기온 숙소 순으로 동쪽으로 이어져요. 텐진에서 하카타역은 지하철 공항선으로 5분.',
+ '나가하마 시장(택시 10분) → 오호리 공원 → 지하철로 텐진(2정거장) → 하카타역 선물 → 기온 숙소 순으로 서쪽에서 동쪽으로 이어져요. 공원에서 더 놀고 싶으면 모모치 해변·후쿠오카 타워로 바꿔도 돼요.',
  '짐은 오후를 보낼 곳 근처에 맡겨요. 하카타역·캐널시티 쪽이면 Crosta 하카타, 텐진이면 니시테쓰 텐진역, 숙소가 맡아주면 기온 스테이. 17:30쯤 짐을 찾아 공항으로.'
 ];
 const preferred = [
- ['karonouron','issou','tetsunabe','houuntei','kawataro','mentai','yamanaka','toriden','nagano','yatai','suzukake','aozora','shrine','canal'],
- ['ramen','daruma','hyotan','kaiten','gomasaba','hirao','parco','chika','one','solaria','hankyu','amu','kuroda','toriden','nagano','tetsunabe','houuntei','kawataro','maedaya','yamanaka','aozora','comatsu'],
- ['crosta','stayluggage','lockers','tenjinluggage','taira','ikkousha','inaba','daichi','karonouron','nobuhide','canal','amu','hankyu','shrine','uogashi','oyama','maedaya','comatsu']
+ ['karonouron','issou','tetsunabe','houuntei','kawataro','mentai','toriden','nagano','yatai','suzukake','aozora','shrine','canal'],
+ ['okiyo','ohori','momochi','ropponmatsu','nishijin','dazaifu','ramen','daruma','hyotan','kaiten','gomasaba','hirao','parco','chika','one','solaria','hankyu','amu','kuroda','toriden','nagano','tetsunabe','houuntei','kawataro','aozora','comatsu','craft','beerkichi'],
+ ['crosta','stayluggage','lockers','tenjinluggage','taira','ikkousha','inaba','daichi','karonouron','nobuhide','canal','amu','hankyu','shrine','lalaport','uogashi','comatsu']
 ];
 function allowedTypes(key) {
  if (key === 'yatai') return ['맛집','맥주'];
@@ -214,7 +221,7 @@ function allowedTypes(key) {
 }
 function selectedKey(day, slot, key) {
  const selected = selections[day]?.[slot];
- return (selected === 'skip' && key === 'shrine') ||
+ return (selected === 'skip' && places[key]?.[0] === '산책') ||
    (places[selected] && places[key] && allowedTypes(key).includes(places[selected][0])) ? selected : key;
 }
 function saveSelection() {
@@ -280,7 +287,7 @@ function openPicker(day, slot) {
  picker.querySelector('.picker-slot').textContent = days[day][0]+' · '+time;
  const option = (id,name,desc,extra='') => '<article class="option'+(id===current?' current':'')+'"><button type="button" data-pick="'+id+'"'+(id===current?' aria-current="true"':'')+'><span class="stop-name">'+name+badge(id)+(id===current?' <span class="badge now">지금 일정</span>':'')+'</span><span class="stop-desc">'+desc+'</span></button>'+extra+'</article>';
  picker.querySelector('.picker-body').innerHTML =
-  (key==='shrine'?option('skip','산책 건너뛰기','이 시간은 비워 두고 쉬어요.'):'') +
+  (places[key][0]==='산책'?option('skip','산책 건너뛰기','이 시간은 비워 두고 쉬어요.'):'') +
   slotGroups(day,key).map(([name,ids])=>'<section><h4>'+name+'</h4>'+ids.map(id=>option(id,places[id][1],places[id][2],links(places[id],id))).join('')+'</section>').join('');
  picker.showModal();
  picker.offsetWidth; // start the slide-in from the off-screen position
