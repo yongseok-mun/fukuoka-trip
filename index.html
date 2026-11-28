@@ -11,18 +11,18 @@ header{background:#211c16;color:var(--paper)}.top{display:flex;justify-content:s
 .hero{min-height:490px;display:grid;align-items:end;isolation:isolate;position:relative;background:#36231b;color:#fff9ea;overflow:hidden}.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#21130f 7%,#21130fdf 30%,#21130f77 60%,#21130f30),linear-gradient(0deg,#18100dcc,transparent 42%),url("https://www.crossroadfukuoka.jp/business/photo/image/2390") center 56%/cover}.hero .wrap{padding:68px 0 74px}.date{color:var(--gold);font:700 15px ui-monospace,monospace;letter-spacing:.12em}.hero h1{font-weight:950;letter-spacing:-.085em;line-height:1.04;font-size:clamp(62px,10vw,116px);margin:18px 0 22px}.hero h1 span{color:var(--gold)}.hero p{margin:0;font-size:clamp(15px,2vw,19px)}.photo{position:absolute;bottom:9px;right:max(22px,calc((100vw - 1120px)/2));font-size:10px;color:#ffefdc}
 .strip{background:#f8c770;border-bottom:1px solid #c89246}.strip .wrap{padding:16px 0;font-weight:750;font-size:14px}.strip span{margin-right:12px;color:#71331f}.section{padding:60px 0}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}h2{font-size:clamp(32px,5vw,51px);line-height:1.1;letter-spacing:-.065em;margin:0}.section-head p,.note{color:var(--muted);margin:0;font-size:14px}
 .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:0 0 18px}.tabs button{border:1px solid var(--line);background:transparent;text-align:left;border-radius:11px;color:var(--ink);padding:14px 17px}.tabs button[aria-pressed=true]{color:#fff8ec;background:var(--red);border-color:var(--red)}.tabs strong,.tabs small{display:block}.tabs strong{font-size:19px}.tabs small{font-size:12px}.itinerary{display:grid;grid-template-columns:.85fr 1.65fr;background:#fffaf1;border:1px solid var(--line);border-radius:15px;overflow:hidden}.day{background:#f3e5cc;padding:28px}.day small{font-weight:750;color:#7b3422}.day h3{font-size:32px;letter-spacing:-.06em;line-height:1.2;margin:9px 0}.day p{font-size:14px;color:var(--muted)}.stops{padding:7px 22px}.stop{display:grid;grid-template-columns:68px 1fr;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}.stop:last-child{border-bottom:0}.time{color:#863a27;font-size:13px;font-weight:750;padding-top:2px}.stop h4,.stop p{margin:0}.stop p{font-size:14px;color:var(--muted);margin:3px 0 6px}.links{display:flex;gap:14px;font-size:12px;font-weight:750}.links a{text-underline-offset:3px}
-#places{border-top:1px solid var(--line)}.filters{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 16px}.filters button{border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:transparent;color:var(--ink)}.filters button[aria-pressed=true]{background:#211c16;color:#fff;border-color:#211c16}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{padding:18px;border:1px solid var(--line);background:#fffaf1;border-radius:10px}.card small{color:#863a27;font-weight:800}.card h3{margin:5px 0;font-size:20px;line-height:1.25;letter-spacing:-.04em}.card p{color:var(--muted);font-size:14px;margin:0 0 10px}.reminder{margin:25px 0 0;padding:15px 17px;border-left:3px solid var(--red);background:#f3e5cc;font-size:14px}.reminder a{text-underline-offset:3px}footer{background:#211c16;color:#f9f3e6;padding:18px 0;font-size:13px}
+#places{border-top:1px solid var(--line)}.filters{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0 16px}.filters button{border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:transparent;color:var(--ink)}.filters button[aria-pressed=true]{background:#211c16;color:#fff;border-color:#211c16}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{padding:18px;border:1px solid var(--line);background:#fffaf1;border-radius:10px}.links{flex-wrap:wrap}.subfilters{margin-top:-6px}.subfilters[hidden]{display:none}.place-group+.place-group{margin-top:28px}.place-group>h3{margin:0 0 10px;font-size:19px}.card small{color:#863a27;font-weight:800}.card h3{margin:5px 0;font-size:20px;line-height:1.25;letter-spacing:-.04em}.card p{color:var(--muted);font-size:14px;margin:0 0 10px}.reminder{margin:25px 0 0;padding:15px 17px;border-left:3px solid var(--red);background:#f3e5cc;font-size:14px}.reminder a{text-underline-offset:3px}footer{background:#211c16;color:#f9f3e6;padding:18px 0;font-size:13px}
 @media(max-width:650px){.wrap{width:calc(100% - 32px)}.top{min-height:58px}.top nav{gap:12px}.hero{min-height:415px}.hero .wrap{padding:47px 0 57px}.hero::before{background-position:63% center}.section{padding:38px 0}.itinerary{grid-template-columns:1fr}.day{padding:18px}.day h3{font-size:25px}.day p{margin:5px 0}.stops{padding:4px 14px}.tabs button{padding:10px}.tabs strong{font-size:16px}.cards{grid-template-columns:1fr 1fr}}@media(max-width:360px){.cards{grid-template-columns:1fr}.hero h1{font-size:53px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header><div class="wrap top"><a class="brand" href="#top">후쿠오카 한 잔</a><nav aria-label="페이지 메뉴"><a href="#schedule">일정</a><a href="#places">장소 모아보기</a></nav></div></header>
+<header><div class="wrap top"><a class="brand" href="#top">후쿠오카 한 잔</a><nav aria-label="페이지 메뉴"><a href="#schedule">일정</a><a href="#places">장소 후보</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="wrap"><div class="date">2026.12.27 — 12.29 · 2박 3일</div><h1>후쿠오카<br><span>한 잔.</span></h1><p>친구들과 라멘 한 그릇, 텐진 쇼핑, 로컬 생맥주.</p></div><a class="photo" href="https://www.crossroadfukuoka.jp/business/photo/2390">사진 제공 · 후쿠오카현 관광연맹</a></section>
 <div class="strip"><div class="wrap"><span>여행 동선</span> 하카타·나카스 → 텐진·다이묘 → 하카타</div></div>
 <section class="wrap" aria-label="숙소" style="padding-top:26px"><article class="card"><small>숙소 · 3명 · 2박</small><h3>기온 스테이</h3><p>12월 27일 체크인 · 12월 29일 체크아웃</p><div class="links"><a href="https://www.booking.com/hotel/jp/gion-stay.ko.html" target="_blank" rel="noopener">Booking.com 숙소 안내 ↗</a></div></article></section>
 <section id="schedule" class="wrap section"><div class="section-head"><h2>3일 일정</h2><p>가는 편 06:55 · 돌아오는 편 21:00 (현지 출발 시각)</p></div><div class="tabs" aria-label="여행 날짜"></div><div class="itinerary" aria-live="polite"></div></section>
-<section id="places" class="wrap section"><div class="section-head"><h2>장소 모아보기</h2></div><div class="filters" aria-label="장소 종류"></div><div class="cards" aria-live="polite"></div><p class="reminder"><strong>연말 체크</strong> · 모츠나베는 인원수에 맞춰 예약을 확인하고, 야타이와 탭룸은 출발 전에 영업 공지를 한 번 더 봐요. <a href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904" target="_blank" rel="noopener">JR 하카타시티 연말 공지 ↗</a></p></section>
+<section id="places" class="wrap section"><div class="section-head"><h2>장소 후보</h2><p>메뉴별로 골라보고 타베로그에서 최신 평점·후기·메뉴를 확인해요.</p></div><div class="filters" aria-label="장소 종류"></div><div class="filters subfilters" aria-label="맛집 메뉴" hidden></div><div class="place-groups" aria-live="polite"></div><p class="reminder"><strong>연말 체크</strong> · 모츠나베는 인원수에 맞춰 예약을 확인하고, 야타이와 탭룸은 출발 전에 영업 공지를 한 번 더 봐요. <a href="https://www.jrhakatacity.com/newsevent/detail/?cd=000904" target="_blank" rel="noopener">JR 하카타시티 연말 공지 ↗</a></p></section>
 </main><footer><div class="wrap">후쿠오카 한 잔 · 2026.12.27–29</div></footer>
 <script>
 const places = {
@@ -36,6 +36,55 @@ const places = {
  comatsu:['맥주','후쿠오카 크래프트 × 코마츠','하카타역 쪽의 탭룸. 나카스 야타이 대신 들르거나 저녁 전에 한 잔.','FUKUOKA CRAFT BREWING with COMATSU Hakata','https://fukuokacraft.com/pages/taproom'],
  shrine:['산책','구시다 신사','시간이 남으면 나카스로 가기 전에 20분 정도만 둘러봐요.','Kushida Shrine Fukuoka','https://gofukuoka.jp/en/spots/detail/26906']
 };
+const foodGroups = {
+ '돈코츠 라멘':['ramen','issou'],
+ '우동':['daichi','inaba'],
+ '모츠나베':['yamanaka','oyama'],
+ '미즈타키':['toriden','nagano'],
+ '스시·해산물':['hyotan','kaiten','gomasaba','toyoichi'],
+ '야키토리·닭껍질':['suikyo','kawaya'],
+ '교자':['tetsunabe','lee'],
+ '명란·덴푸라':['mentai','hirao'],
+ '야타이':['yatai','tomochan'],
+ '디저트':['suzukake']
+};
+const reviews = {
+ ramen:'A400103/40004980', yamanaka:'A400101/40055183',
+ craft:'A400104/40046365', comatsu:'A400101/40066989'
+};
+// Newly added candidates use the exact branch name as the Google Maps query.
+const candidates = {
+ issou:['맛집','하카타 잇소 기온점','기온 · 진한 돈코츠. 숙소 근처에서 라멘 먹고 싶을 때.','博多一双 祇園店','A400101/40044110'],
+ daichi:['맛집','다이치노 우동 하카타역 지하점','하카타역 · 그릇을 덮는 우엉튀김 우동.','大地のうどん 博多駅ちかてん','A400101/40035066'],
+ inaba:['맛집','이나바 우동 하카타 데이토스점','하카타역 · 부드러운 면과 다시 국물. 마지막 날 가벼운 점심 후보.','因幡うどん 博多デイトス店','A400101/40005857'],
+ oyama:['맛집','오오야마 하카타 데이토스점','하카타역 · 진한 미소 모츠나베. 역에서 식사까지 해결할 때.','博多もつ鍋おおやま 博多デイトス','A400101/40020580'],
+ toriden:['맛집','토리덴 하카타 본점','나카스카와바타 · 닭 육수가 진한 미즈타키. 셋이 앉아 먹는 저녁 후보.','とり田 博多本店','A400102/40037654'],
+ nagano:['맛집','미즈타키 나가노','나카스카와바타 · 닭전골 노포. 저녁은 예약 가능 여부부터 확인.','水たき 長野','A400102/40000010'],
+ hyotan:['맛집','효탄 스시','텐진 · 니기리와 해산물 요리. 쇼핑 중 들르기 좋은 스시 후보.','ひょうたん寿司 天神','A400103/40001153'],
+ kaiten:['맛집','효탄 회전초밥','텐진 · 소라리아 스테이지 지하. 원하는 초밥을 한 접시씩.','ひょうたんの回転寿司','A400103/40000187'],
+ gomasaba:['맛집','하카타 고마사바야','아카사카 · 참깨 양념 고등어와 생선 정식. 다이묘 가기 전 점심 후보.','博多ごまさば屋','A400104/40034751'],
+ toyoichi:['맛집','하카타 토요이치 베이사이드점','베이사이드 · 초밥을 골라 먹는 해산물 가게. 항구 쪽까지 갈 여유가 있을 때.','博多豊一 ベイサイドプレイス博多','A400102/40035456'],
+ suikyo:['맛집','토리카와 스이쿄','야쿠인오도리 · 돌돌 만 닭껍질 꼬치와 생맥주.','とりかわ 粋恭','A400104/40000336'],
+ kawaya:['맛집','카와야 시로가네점','야쿠인 · 닭껍질 꼬치에 다른 부위도 섞어 주문하기 좋아요.','かわ屋 白金店','A400104/40005228'],
+ tetsunabe:['맛집','하카타 기온 테츠나베','기온 · 뜨거운 철판에 나오는 한입 교자. 숙소 근처 맥주 안주 후보.','博多祇園鉄なべ','A400101/40000836'],
+ lee:['맛집','교자 리','야쿠인 · 군만두와 물만두를 나눠 먹기 좋은 중화요리집.','餃子 李 薬院','A400104/40000194'],
+ mentai:['맛집','간소 하카타 멘타이쥬','니시나카스 · 통명란을 올린 밥. 쇼핑 전 아침이나 점심 후보.','元祖博多めんたい重 西中洲','A400103/40025222'],
+ hirao:['맛집','덴푸라 히라오 아크로스점','텐진 · 카운터에서 갓 튀긴 덴푸라를 하나씩 받는 정식.','天麩羅処ひらお アクロス店','A400103/40049747'],
+ tomochan:['맛집','야타이 토모짱','텐진 · 오뎅과 라멘을 곁들일 수 있는 포장마차.','屋台ともちゃん 福岡','A400103/40019895'],
+ suzukake:['맛집','스즈카케 본점','나카스카와바타 · 화과자를 선물로 사거나 달달하게 쉬어가기.','鈴懸 本店','A400102/40006207'],
+ beerkichi:['맥주','비어키치','텐진미나미 · 회전 탭으로 다양한 크래프트 맥주를 맛보는 2차 후보.','BEERKICHI 福岡','A400103/40051753'],
+ aozora:['맥주','아오조라 브루어리 하카타점','고후쿠마치 · 매장에서 양조하는 맥주. 기온·나카스 쪽 저녁과 묶기 좋아요.','あおぞらブルワリー 博多店屋町','A400106/40061021']
+};
+for (const [key,[type,name,description,query,review]] of Object.entries(candidates)) {
+ places[key] = [type,name,description,query];
+ reviews[key] = review;
+}
+Object.assign(places,{
+ canal:['쇼핑','캐널시티 하카타','기온 · 숙소에서 쇼핑하러 가기 좋은 복합몰. 패션과 캐릭터 굿즈.','Canal City Hakata','https://www.crossroadfukuoka.jp/en/spot/12311'],
+ hankyu:['쇼핑','하카타 한큐','하카타역 · 지하 식품관에서 과자와 먹거리 선물 사기.','Hakata Hankyu','https://www.hankyu-dept.co.jp/hakata/'],
+ one:['쇼핑','원 후쿠오카 빌딩','텐진 · 패션과 리빙 매장을 둘러보고 카페에서 쉬기.','ONE FUKUOKA BLDG','https://onefukuoka-building.jp/'],
+ solaria:['쇼핑','솔라리아 플라자','텐진 · 패션과 잡화. 파르코와 함께 묶기 좋은 쇼핑몰.','Solaria Plaza Fukuoka','https://www.solariaplaza.com/']
+});
 const travel = {
  outbound:['이동','한국 출발','06:55 출발편. 출발 공항과 체크인 마감은 항공권에서 확인해요.'],
  arrival:['이동','후쿠오카 공항 → 기온','입국 후 기온으로 이동해 점심. 짐을 먼저 맡길 수 있는지는 숙소에 확인해요.','Fukuoka Airport International Terminal','https://www.fukuoka-airport.jp/en/access/index.html'],
@@ -48,13 +97,36 @@ const days = [
  ['12.28 월','텐진 · 다이묘','낮엔 쇼핑, 밤엔 탭룸','텐진에서 점심과 쇼핑을 하고 다이묘에서 맥주로 마무리해요.',[['점심','ramen'],['오후','parco'],['오후','chika'],['저녁','craft']]],
  ['12.29 화','하카타 · 공항','선물 사고 공항으로','기온 스테이 체크아웃 후 하카타역에서 점심과 선물 쇼핑. 21:00 비행기에 맞춰 저녁 전에 공항으로 이동해요.',[['오전','checkout'],['점심·오후','amu'],['17:30경','airport'],['21:00','inbound']]]
 ];
-const links = ([,,,query,url]) => url ? '<div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query)+'">지도 ↗</a><a target="_blank" rel="noopener" href="'+url+'">공식 안내 ↗</a></div>' : '';
+function external(url,label) {
+ return '<a target="_blank" rel="noopener" href="'+url+'">'+label+' ↗</a>';
+}
+function links([,,,query,url], key) {
+ const review = reviews[key];
+ if(!query) return '';
+ const map = external('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query),'구글 지도');
+ const tabelog = review ? external('https://tabelog.com/fukuoka/A4001/'+review+'/','타베로그') : '';
+ const official = url ? external(url,'공식 안내') : '';
+ return '<div class="links">'+map+tabelog+official+'</div>';
+}
 function renderDay(index){
  const [date,area,title,description,stops]=days[index];
- document.querySelector('.itinerary').innerHTML='<div class="day"><small>'+date+' · '+area+'</small><h3>'+title+'</h3><p>'+description+'</p></div><div class="stops">'+stops.map(([time,key])=>{const p=places[key] ?? travel[key];return '<article class="stop"><span class="time">'+time+'</span><div><h4>'+p[1]+'</h4><p>'+p[2]+'</p>'+links(p)+'</div></article>'}).join('')+'</div>';
+ document.querySelector('.itinerary').innerHTML='<div class="day"><small>'+date+' · '+area+'</small><h3>'+title+'</h3><p>'+description+'</p></div><div class="stops">'+stops.map(([time,key])=>{const p=places[key] ?? travel[key];return '<article class="stop"><span class="time">'+time+'</span><div><h4>'+p[1]+'</h4><p>'+p[2]+'</p>'+links(p,key)+'</div></article>'}).join('')+'</div>';
 }
-function renderPlaces(filter){
- document.querySelector('.cards').innerHTML=Object.values(places).filter(p=>filter==='전체'||p[0]===filter).map(p=>'<article class="card"><small>'+p[0]+'</small><h3>'+p[1]+'</h3><p>'+p[2]+'</p>'+links(p)+'</article>').join('');
+function renderPlaces(filter, cuisine='전체') {
+ const food = Object.entries(foodGroups).filter(([name])=>cuisine==='전체'||name===cuisine);
+ const other = ['맥주','쇼핑','산책'].map(type=>[type,Object.keys(places).filter(key=>places[key][0]===type)]);
+ const groups = filter==='전체' ? [...food,...other] : filter==='맛집' ? food : other.filter(([type])=>type===filter);
+ const showCuisine = filter==='맛집';
+ const subfilters = document.querySelector('.subfilters');
+ subfilters.hidden = !showCuisine;
+ for (const button of subfilters.children) button.setAttribute('aria-pressed',String(button.textContent===cuisine));
+ document.querySelector('.place-groups').innerHTML=groups.map(([name,keys])=>{
+  const cards=keys.map(key=>{
+   const p=places[key];
+   return '<article class="card"><h4 style="margin:0 0 5px;font-size:18px">'+p[1]+'</h4><p>'+p[2]+'</p>'+links(p,key)+'</article>';
+  }).join('');
+  return '<section class="place-group"><h3>'+name+' <small>('+keys.length+')</small></h3><div class="cards">'+cards+'</div></section>';
+ }).join('');
 }
 function controls(container, items, label, activate){
  const group=document.querySelector(container);
@@ -72,6 +144,7 @@ function controls(container, items, label, activate){
 }
 controls('.tabs',days,day=>'<strong>'+day[0]+'</strong><small>'+day[1]+'</small>',(_,index)=>renderDay(index));
 controls('.filters',['전체','맛집','쇼핑','맥주','산책'],filter=>filter,renderPlaces);
+controls('.subfilters',['전체',...Object.keys(foodGroups)],filter=>filter,filter=>renderPlaces('맛집',filter));
 renderDay(0);
 renderPlaces('전체');
 </script>
